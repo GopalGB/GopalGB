@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1y1udm4"><img src="https://i.redd.it/7313n4ui5y2i1.png" alt="riemannHypothesisSolved" width="480" /></a><br />
-  <sub><b>riemannHypothesisSolved</b> — r/ProgrammerHumor · 3,702 upvotes</sub>
+  <a href="https://redd.it/1y7dg1q"><img src="https://i.redd.it/gzapu4hvaa4i1.png" alt="heDiscoveredCoding" width="480" /></a><br />
+  <sub><b>heDiscoveredCoding</b> — r/ProgrammerHumor · 14,405 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
