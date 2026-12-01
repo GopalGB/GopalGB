@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1y4ipsn"><img src="https://i.redd.it/oc8vke7eel3i1.png" alt="thisIsWhyWeDontReturnInFinallyBlocks" width="480" /></a><br />
-  <sub><b>thisIsWhyWeDontReturnInFinallyBlocks</b> — r/ProgrammerHumor · 2,885 upvotes</sub>
+  <a href="https://redd.it/1y9pe5y"><img src="https://i.redd.it/q1ikmmd7ju4i1.png" alt="gitRestoreWorkLifeBalance" width="480" /></a><br />
+  <sub><b>gitRestoreWorkLifeBalance</b> — r/ProgrammerHumor · 3,067 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
