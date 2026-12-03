@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1y9pe5y"><img src="https://i.redd.it/q1ikmmd7ju4i1.png" alt="gitRestoreWorkLifeBalance" width="480" /></a><br />
-  <sub><b>gitRestoreWorkLifeBalance</b> — r/ProgrammerHumor · 3,067 upvotes</sub>
+  <a href="https://redd.it/1y8qny6"><img src="https://i.redd.it/g84lvoejim4i1.png" alt="Big things happening guys" width="480" /></a><br />
+  <sub><b>Big things happening guys</b> — r/linuxmemes · 4,162 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
