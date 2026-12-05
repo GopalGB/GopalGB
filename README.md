@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1ybpg3k"><img src="https://i.redd.it/uzgrc2ck8b5i1.png" alt="softwareVulnerabilities" width="480" /></a><br />
-  <sub><b>softwareVulnerabilities</b> — r/ProgrammerHumor · 16,413 upvotes</sub>
+  <a href="https://redd.it/1yc0k0c"><img src="https://i.redd.it/zdh847aqud5i1.png" alt="readTheDocumentation" width="480" /></a><br />
+  <sub><b>readTheDocumentation</b> — r/ProgrammerHumor · 9,351 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
