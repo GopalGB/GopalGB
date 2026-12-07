@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1ycxtkh"><img src="https://i.redd.it/obxigqhikl5i1.png" alt="postQuantumReadiness" width="480" /></a><br />
-  <sub><b>postQuantumReadiness</b> — r/ProgrammerHumor · 9,298 upvotes</sub>
+  <a href="https://redd.it/1ydghdb"><img src="https://i.redd.it/5ye92pcmgq5i1.png" alt="explainUdpToMe" width="480" /></a><br />
+  <sub><b>explainUdpToMe</b> — r/ProgrammerHumor · 8,324 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
