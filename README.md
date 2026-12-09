@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1yboiai"><img src="https://i.redd.it/nnyrhm6pxa5i1.gif" alt="yesItWasInRust" width="480" /></a><br />
-  <sub><b>yesItWasInRust</b> — r/ProgrammerHumor · 8,346 upvotes</sub>
+  <a href="https://redd.it/1yf84ix"><img src="https://i.redd.it/8yqflvfh366i1.png" alt="beepBoopPolymorphism" width="480" /></a><br />
+  <sub><b>beepBoopPolymorphism</b> — r/ProgrammerHumor · 7,559 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
