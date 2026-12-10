@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1yf84ix"><img src="https://i.redd.it/8yqflvfh366i1.png" alt="beepBoopPolymorphism" width="480" /></a><br />
-  <sub><b>beepBoopPolymorphism</b> — r/ProgrammerHumor · 7,559 upvotes</sub>
+  <a href="https://redd.it/1yhgu63"><img src="https://i.redd.it/bptgt9gxzp6i1.png" alt="asyncJavascript" width="480" /></a><br />
+  <sub><b>asyncJavascript</b> — r/ProgrammerHumor · 9,445 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
