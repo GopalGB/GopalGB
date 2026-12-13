@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1yg32tr"><img src="https://i.redd.it/qaoy1g5dfd6i1.png" alt="restaurantBillAndSQLInjection" width="480" /></a><br />
-  <sub><b>restaurantBillAndSQLInjection</b> — r/ProgrammerHumor · 6,271 upvotes</sub>
+  <a href="https://redd.it/1ygpt58"><img src="https://i.redd.it/sou6oa7yaj6i1.png" alt="iCantCodeAnymore" width="480" /></a><br />
+  <sub><b>iCantCodeAnymore</b> — r/ProgrammerHumor · 5,270 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
