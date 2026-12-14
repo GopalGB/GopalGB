@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1ygpt58"><img src="https://i.redd.it/sou6oa7yaj6i1.png" alt="iCantCodeAnymore" width="480" /></a><br />
-  <sub><b>iCantCodeAnymore</b> — r/ProgrammerHumor · 5,270 upvotes</sub>
+  <a href="https://redd.it/1yjo087"><img src="https://i.redd.it/xan4uatsq97i1.png" alt="rewriteInRustBro" width="480" /></a><br />
+  <sub><b>rewriteInRustBro</b> — r/ProgrammerHumor · 6,336 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
