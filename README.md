@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1ymhmre"><img src="https://i.redd.it/8fdjxbvoyy7i1.png" alt="programmerProfilePicTierList" width="480" /></a><br />
-  <sub><b>programmerProfilePicTierList</b> — r/ProgrammerHumor · 3,896 upvotes</sub>
+  <a href="https://redd.it/1ykl86u"><img src="https://i.redd.it/5lt6oh5jli7i1.png" alt="Made with GIMP" width="480" /></a><br />
+  <sub><b>Made with GIMP</b> — r/linuxmemes · 3,838 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
