@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1yj7arf"><img src="https://i.redd.it/a5kugkexk57i1.png" alt="sqlInLowerCase" width="480" /></a><br />
-  <sub><b>sqlInLowerCase</b> — r/ProgrammerHumor · 3,490 upvotes</sub>
+  <a href="https://redd.it/1yonyzr"><img src="https://i.redd.it/y83unwd8si8i1.png" alt="terminalEfficiency" width="480" /></a><br />
+  <sub><b>terminalEfficiency</b> — r/ProgrammerHumor · 4,129 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
