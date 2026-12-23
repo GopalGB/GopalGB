@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1yos8b2"><img src="https://i.redd.it/hd069mteoj8i1.png" alt="letsSeePaulAllensPublicKey" width="480" /></a><br />
-  <sub><b>letsSeePaulAllensPublicKey</b> — r/ProgrammerHumor · 3,640 upvotes</sub>
+  <a href="https://redd.it/1ymlklb"><img src="https://i.redd.it/6qh47j38sz7i1.png" alt="Linus spitting facts since day one" width="480" /></a><br />
+  <sub><b>Linus spitting facts since day one</b> — r/linuxmemes · 2,889 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
