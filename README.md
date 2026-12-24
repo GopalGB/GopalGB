@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1ymlklb"><img src="https://i.redd.it/6qh47j38sz7i1.png" alt="Linus spitting facts since day one" width="480" /></a><br />
-  <sub><b>Linus spitting facts since day one</b> — r/linuxmemes · 2,889 upvotes</sub>
+  <a href="https://redd.it/1yrtdsj"><img src="https://i.redd.it/diwlqimr9b9i1.png" alt="darkTheme" width="480" /></a><br />
+  <sub><b>darkTheme</b> — r/ProgrammerHumor · 6,848 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
