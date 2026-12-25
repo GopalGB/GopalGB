@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1yrtdsj"><img src="https://i.redd.it/diwlqimr9b9i1.png" alt="darkTheme" width="480" /></a><br />
-  <sub><b>darkTheme</b> — r/ProgrammerHumor · 6,848 upvotes</sub>
+  <a href="https://redd.it/1ysj8u0"><img src="https://i.redd.it/hewe31gloh9i1.png" alt="Real" width="480" /></a><br />
+  <sub><b>Real</b> — r/linuxmemes · 4,666 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
