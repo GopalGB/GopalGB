@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1yr61z5"><img src="https://i.redd.it/3rx0wm7rb59i1.png" alt="Please support your favorite FOSS apps" width="480" /></a><br />
-  <sub><b>Please support your favorite FOSS apps</b> — r/linuxmemes · 4,055 upvotes</sub>
+  <a href="https://redd.it/1ywo0ko"><img src="https://i.redd.it/6859pd2mpjai1.png" alt="googleHacked" width="480" /></a><br />
+  <sub><b>googleHacked</b> — r/ProgrammerHumor · 13,522 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
