@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1ywo0ko"><img src="https://i.redd.it/6859pd2mpjai1.png" alt="googleHacked" width="480" /></a><br />
-  <sub><b>googleHacked</b> — r/ProgrammerHumor · 13,522 upvotes</sub>
+  <a href="https://redd.it/1yrvc0f"><img src="https://i.redd.it/iybyuk6ppb9i1.png" alt="proveYouAreNotHuman" width="480" /></a><br />
+  <sub><b>proveYouAreNotHuman</b> — r/ProgrammerHumor · 3,389 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
