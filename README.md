@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1yrvc0f"><img src="https://i.redd.it/iybyuk6ppb9i1.png" alt="proveYouAreNotHuman" width="480" /></a><br />
-  <sub><b>proveYouAreNotHuman</b> — r/ProgrammerHumor · 3,389 upvotes</sub>
+  <a href="https://redd.it/1yy2i3w"><img src="https://i.redd.it/ciq42k0qxvai1.png" alt="getReadyForTheFuture" width="480" /></a><br />
+  <sub><b>getReadyForTheFuture</b> — r/ProgrammerHumor · 9,679 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
