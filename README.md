@@ -73,8 +73,8 @@ safe-for-work posts only. The script is in `.github/workflows/daily-meme.yml`.
 
 <!-- MEME:START -->
 <p align="center">
-  <a href="https://redd.it/1yy2i3w"><img src="https://i.redd.it/ciq42k0qxvai1.png" alt="getReadyForTheFuture" width="480" /></a><br />
-  <sub><b>getReadyForTheFuture</b> — r/ProgrammerHumor · 9,679 upvotes</sub>
+  <a href="https://redd.it/1yy9cez"><img src="https://i.redd.it/i4vex9wijxai1.png" alt="cavemanDevelopers" width="480" /></a><br />
+  <sub><b>cavemanDevelopers</b> — r/ProgrammerHumor · 7,222 upvotes</sub>
 </p>
 <!-- MEME:END -->
 
